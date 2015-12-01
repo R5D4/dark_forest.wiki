@@ -4,7 +4,7 @@ The focus of development is on **gameplay** and **replay value**.
 
 ## Gameplay Goals
 
-* Enjoyable core gameplay mechanics (exploration and flexibility in achieving goals)
+* Enjoyable core gameplay mechanics
 * Short sessional play (under 10 minutes per run)
 * Gameplay depends on a mixture of random factors and player decisions
 * Multiple viable and distinct play-styles
