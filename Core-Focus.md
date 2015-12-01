@@ -1,3 +1,5 @@
+# Core Focus
+
 The focus of development is on **gameplay** and **replay value**. 
 
 ## Gameplay Goals
