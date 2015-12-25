@@ -34,8 +34,33 @@
 4. After locating the lair, the player can prepare for a daytime strike on the boss.
 5. Alternatively, the player can choose to go after the boss directly during the night. The fight is more difficult but the player does not need to locate the lair, which might be difficult.
 
+Notes:
+- The game starts with the player being weak but gradually getting stronger, then attempting to defeat the boss. Time limit gives a feeling urgency to the gameplay.
 - we want to discourage the player from trying to take on the boss so early (and during the night). The boss should be sufficiently strong at this point that the player is unlikely to win a fight on the first few nights.
+  - Boss has a nighttime bonus, player has nighttime penalty to stats
 - we want to encourage exploration in this game. Finding the lair offers the player a way to reliably find the boss (boss always hides in lair during daytime) and have the best chance of defeating it (daylight bonus for the player).
+  - Boss has daytime penalty to stats, player has daytime bonus
+  - Boss cannot escape if cornered in its lair?
 - The lair can only be located by searching a scene. There is only one lair in the game and the player only has a 30% chance of revealing a lair even in the correct scene. The lair's location can be deduced by the frequency of clues and the directions of footprints in the surrounding scenes. No direct in-game hints will be provided.
 
+### Combat
+- The game progression mainly serves to increase the player character's combat effectiveness since the player must defeat the boss in combat to win.
+- Currently just a very simple system, we can completely overhaul combat with relatively little effect on other parts of the game
+
+#### Alternative Combat #1: Cards/Rock-Paper-Scissors
+- Rips off Guild of Dungeoneering
+- Combatants have decks of cards representing combat actions
+- Each round, each player picks one card out of their hand and the effects are determined by the interaction of the two cards
+
+#### Alternative Combat #2: Action Points
+- Rips off Fallout
+- The player has a limited number of Action Points.
+- Each combat action uses up a number of Action Points.
+- Action points will recharge once the enemy has taken its turn.
+
+#### Alternative Combat #3: Timed
+- Rips off Tales of Phantasia
+- Each combat action takes a certain number of time units to complete
+- Once an action is completed, the player can choose to execute another combat action
+- Allows different play styles (lots of short actions vs a few long actions)
 
