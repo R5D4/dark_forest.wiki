@@ -16,10 +16,26 @@
   - Once in lair, hides until nightfall
 
 ### Scene Environment and Generation
-- Parts of a scene environment
+- Parts of a scene
   - Lair (optional)
   - Available items
   - Permanent environmental features (plants/animals, rivers, mountains, swamps, etc.)
   - Clues (footprints, dead animals, damage to scenery, etc.)
+
+### Clues
+- Idea: instead of having a separate Clue object when a clue is created by the boss, modify the existing Clue object in the scene if any
+  - E.g. The first time the boss leaves footprints will cause a FootprintClue object to be added to the scene's Clue list. Later footprints will modify the first FootprintClue object, maybe incrementing a couple and causing a new descriptive message to be output.
+  - Reason: if we have ten sets of footprints in a scene, we want to describe them as "You see footprints in every direction, but the most recent ones seem to be pointing East." instead of ten lines of "You see a set of footprints pointing X."
+
+### Gameplay Flow
+1. Player arrive at entrance to forest just before sunset (5pm)
+2. As night falls on the first night, the boss starts roaming and leaving clues
+3. The player avoids the boss during the time and explores the map, picking up useful equipment and trying to find the lair
+4. After locating the lair, the player can prepare for a daytime strike on the boss
+5. Alternatively, the player can choose to go after the boss directly during the night. The fight is more difficult but the player does not need to locate the lair, which might be difficult.
+
+- we want to discourage the player from trying to take on the boss so early (and during the night). The boss should be sufficiently strong at this point that the player is unlikely to win a fight on the first few nights.
+- we want to encourage exploration in this game. Finding the lair offers the player a way to reliably find the boss (boss always hides in lair during daytime) and have the best chance of defeating it (daylight bonus for the player).
+- The lair can only be located by searching a scene. There is only one lair in the game and the player only has a 30% chance of revealing a lair even in the correct scene. The lair's location can be deduced by the frequency of clues and the directions of footprints in the surrounding scenes. No direct in-game hints will be provided.
 
 
