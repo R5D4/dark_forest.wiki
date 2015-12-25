@@ -53,7 +53,7 @@ Notes:
 - Each round, each player picks one card out of their hand and the effects are determined by the interaction of the two cards
 
 #### Alternative Combat #2: Action Points
-- Rips off Fallout
+- Rips off Fallout (VATS)
 - The player has a limited number of Action Points.
 - Each combat action uses up a number of Action Points.
 - Action points will recharge once the enemy has taken its turn.
@@ -63,4 +63,5 @@ Notes:
 - Each combat action takes a certain number of time units to complete
 - Once an action is completed, the player can choose to execute another combat action
 - Allows different play styles (lots of short actions vs a few long actions)
+- Has a more realtime feel than the Action Points system
 
