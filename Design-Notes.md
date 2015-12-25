@@ -1,0 +1,12 @@
+## Boss Background and Behaviour
+- Boss used to be "Guardian of the Forest"
+- Driven mad by unknown evil powers
+- Does not eat or drink (or poop)
+- Daytime
+  - Hides in its lair
+  - Does not initiate combat
+- Nighttime
+  - Destroys surrounding forest areas (broken trees, slash marks, dead animals, footprints)
+  - Will initiate combat (X% chance)
+- Leaves forest during new moon and ravages nearby villages (lose condition)
+- Movement
