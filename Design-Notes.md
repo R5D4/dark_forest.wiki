@@ -28,10 +28,10 @@
   - Reason: if we have ten sets of footprints in a scene, we want to describe them as "You see footprints in every direction, but the most recent ones seem to be pointing East." instead of ten lines of "You see a set of footprints pointing X."
 
 ### Gameplay Flow
-1. Player arrive at entrance to forest just before sunset (5pm)
-2. As night falls on the first night, the boss starts roaming and leaving clues
-3. The player avoids the boss during the time and explores the map, picking up useful equipment and trying to find the lair
-4. After locating the lair, the player can prepare for a daytime strike on the boss
+1. Player arrive at entrance to forest just before sunset (5pm).
+2. As night falls on the first night, the boss starts roaming and leaving clues.
+3. The player avoids the boss during the time and explores the map, picking up useful equipment and trying to find the lair.
+4. After locating the lair, the player can prepare for a daytime strike on the boss.
 5. Alternatively, the player can choose to go after the boss directly during the night. The fight is more difficult but the player does not need to locate the lair, which might be difficult.
 
 - we want to discourage the player from trying to take on the boss so early (and during the night). The boss should be sufficiently strong at this point that the player is unlikely to win a fight on the first few nights.
