@@ -12,7 +12,7 @@
 - Movement algorithm
   - Leaves lair at nightfall
   - Move through the map randomly, destroying things
-  - Head towards lair X hours before sunrise (shortest path)
+  - Head towards lair using shortest path when sun rises
   - Once in lair, hides until nightfall
 
 ### Scene Environment and Generation
