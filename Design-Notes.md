@@ -22,15 +22,6 @@
   - Permanent environmental features (plants/animals, rivers, mountains, swamps, etc.)
   - Clues (footprints, dead animals, damage to scenery, etc.)
 
-### Clues
-- Idea: instead of having a separate Clue object when a clue is created by the boss, modify the existing Clue object in the scene if any
-  - E.g. The first time the boss leaves footprints will cause a FootprintClue object to be added to the scene's Clue list. Later footprints will modify the first FootprintClue object, maybe incrementing a couple and causing a new descriptive message to be output.
-  - Reason: if we have ten sets of footprints in a scene, we want to describe them as "You see footprints in every direction, but the most recent ones seem to be pointing East." instead of ten lines of "You see a set of footprints pointing X."
-- List of clues
-  - Footprints (w/ direction)
-  - Broken Trees (knocked over)
-  - Dead animals
-
 ### Gameplay Flow
 1. Player arrive at entrance to forest just before sunset (5pm).
 2. As night falls on the first night, the boss starts roaming and leaving clues.
@@ -45,7 +36,33 @@ Notes:
 - we want to encourage exploration in this game. Finding the lair offers the player a way to reliably find the boss (boss always hides in lair during daytime) and have the best chance of defeating it (daylight bonus for the player).
   - Boss has daytime penalty to stats, player has daytime bonus
   - Boss cannot escape if cornered in its lair?
-- The lair can only be located by searching a scene. There is only one lair in the game and the player only has a 30% chance of revealing a lair even in the correct scene. The lair's location can be deduced by the frequency of clues and the directions of footprints in the surrounding scenes. No direct in-game hints will be provided.
+- The lair can only be located by searching a scene. There is only one lair in the game and the player only has a 30% chance of revealing the lair with each search action (in the correct scene). The lair's location can be deduced by the frequency of clues and the directions of footprints in the surrounding scenes. No direct in-game hints will be provided.
+
+### Tracking
+- Tracking has two purposes
+  1. Locate the lair so the player can attack the boss at a later time
+  2. Locate the boss for immediate combat
+- Tracking depends on clues. The interpretation of clues is entirely up to the player. I.e. you can be totally wrong and never find the boss.
+- Two types of clues:
+  1. Directional
+    - Point in the direction of the boss' movement
+    - e.g. footprints
+  2. Nondirectional
+    - No hints about the movement direction of the boss, only hints at its presence
+    - e.g. broken trees, slain animals
+- Nondirectional clues indicate the boss' presence, areas closer to the lair would logically contain more clues.
+- Directional clues indicate the boss' movement, following a fresh trail will lead the player to the lair eventually.
+- The player should use clues and the boss' behaviour pattern to locate the lair or the boss itself.
+- Clues are left frequently, but not always.
+
+### Clues
+- Idea: instead of having a separate Clue object when a clue is created by the boss, modify the existing Clue object in the scene if any
+  - E.g. The first time the boss leaves footprints will cause a FootprintClue object to be added to the scene's Clue list. Later footprints will modify the first FootprintClue object, maybe incrementing a couple and causing a new descriptive message to be output.
+  - Reason: if we have ten sets of footprints in a scene, we want to describe them as "You see footprints in every direction, but the most recent ones seem to be pointing East." instead of ten lines of "You see a set of footprints pointing X."
+- List of clues
+  - Footprints (directional)
+  - Broken Trees
+  - Slain animals
 
 ### Combat
 - The game progression mainly serves to increase the player character's combat effectiveness since the player must defeat the boss in combat to win.
@@ -68,4 +85,3 @@ Notes:
 - Once an action is completed, the player can choose to execute another combat action
 - Allows different play styles (lots of short actions vs a few long actions)
 - Has a more realtime feel than the Action Points system
-
