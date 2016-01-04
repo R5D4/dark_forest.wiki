@@ -55,7 +55,7 @@ Notes:
 - The player should use clues and the boss' behaviour pattern to locate the lair or the boss itself.
 - Clues are left frequently, but not always.
 
-### Clues
+#### Clues
 - Idea: instead of having a separate Clue object when a clue is created by the boss, modify the existing Clue object in the scene if any
   - E.g. The first time the boss leaves footprints will cause a FootprintClue object to be added to the scene's Clue list. Later footprints will modify the first FootprintClue object, maybe incrementing a couple and causing a new descriptive message to be output.
   - Reason: if we have ten sets of footprints in a scene, we want to describe them as "You see footprints in every direction, but the most recent ones seem to be pointing East." instead of ten lines of "You see a set of footprints pointing X."
