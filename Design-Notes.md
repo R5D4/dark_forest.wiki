@@ -85,3 +85,8 @@ Notes:
 - Once an action is completed, the player can choose to execute another combat action
 - Allows different play styles (lots of short actions vs a few long actions)
 - Has a more realtime feel than the Action Points system
+
+#### Graphical Combat: Real Time
+- Rips off Dragon Ball Z: Goku Gekitōden for the Gameboy
+- Square box within which the player and an enemy can fight it out in real time
+- Requires switching over to a graphical interface (not ASCII)
